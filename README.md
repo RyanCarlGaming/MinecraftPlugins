@@ -26,7 +26,7 @@ Containing all of my custom-developed Minecraft plugins. Built with Java for Spi
 
 ## Installation
 
-1. Navigate to the specific plugin folder or check the **Releases** tab to download the compiled `.jar` file.
-2. Go to search bar or `ctrl + r` then type `%appdata%` and drop the `.jar` file into your server's `/plugins/` directory.
-3. Restart or reload your server (`Paper`) to generate the default configuration files.
+1. Navigate to the specific plugin or mod folder or check the **Releases** tab to download the compiled `.jar` file.
+2. Go to search bar or `ctrl + r` then type `%appdata%` and drop the `.jar` file into your server's `/plugins/` directory or if mods, drop the `.jar` file into `mods` folder.
+3. Restart or reload the game (it must be `Fabric loader` to work properly) or your server (`PaperMC`) to generate the default configuration files.
 4. Configure `config.yml` as needed and reload the plugin.
