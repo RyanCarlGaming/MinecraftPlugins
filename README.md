@@ -11,7 +11,7 @@ Containing all of my custom-developed Minecraft plugins. Built with Java for Spi
 | **[Jenny Plugin](#)** | A Virtual Girlfriend Plugin, similar to Jenny Mod but its Safe For Work (SFW) | `26.x` | 🟡 Under Development |
 | **[InfinityStonesV1](#)** | Collect all 6 Stones and rule the World just like in Avengers: Infinity War Movie | `26.x` | 🟡 Under Development |
 | **[DeathSwap](#)** | A Challenge plugin that similar to [Dream's YouTube Video](https://www.youtube.com/watch?v=vXS1pXWslxs) | `26.x` | 💻 Under Testing |
-| **[kapNino.exe](https://github.com/RyanCarlGaming/MinecraftPlugins/releases)** | A Scary/Horror Mod that includes Herobrine, Mimic Players (Skin and Chats) and KapNino Mobs. It also have jumpscare's on screen including unknown structures builds. And lastly it also have a Boss Mob named KapNino Boss and OP Weapons/Tools | `26.3` | 💻 ALPHA Testing |
+| **[kapNino.exe](https://github.com/RyanCarlGaming/MinecraftPlugins/releases)** | A Scary/Horror Mod that includes Herobrine, Mimic Players (Skin and Chats) and KapNino Mobs. It also have jumpscare's on screen including unknown structures builds. And lastly it also have a Boss Mob named KapNino Boss and OP Weapons/Tools | `26.3` | 🟢 Available |
 
 ---
 
